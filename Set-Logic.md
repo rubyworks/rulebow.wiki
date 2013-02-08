@@ -1,9 +1,10 @@
 # Set Logic
 
 Fire uses a special kind of logic which is essentially *set logic*, but slightly modified
-to also handle Boolean values. It does this by converting `false` to empty set, `[]`, and 
+to also handle Boolean values. It does this by converting `false` to empty set, i.e. `[]`, and 
 extending `true` to be a *permissive* set --that is to say, it always defers to the set
-to which it is being compared.
+to which it is being compared. (Note: If it proves problematic to extend TrueClass in this way,
+we will create a new special class for the purpose instead.) 
 
 The following is a series of logic examples along with the key on how to interpret the symbols.
 
