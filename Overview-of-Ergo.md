@@ -101,7 +101,7 @@ to build complex states using logical operators `&` (And) and `|` (Or).
     end
 ```
 
-### Books
+## Books
 
 Rules can be grouped together into books. Books make it possible to
 only run a selection of rules rather than all of them.
@@ -149,7 +149,7 @@ The we can see the rule listed:
     - run unit tests
 ```
 
-### Application
+## Application
 
 To apply your rules simply use the `ergo` command.
 
