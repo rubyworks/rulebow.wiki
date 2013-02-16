@@ -20,8 +20,8 @@ end
 
 ## Using Mast Tool
 
-The [mast](http://github.com/rubyworks/mast) is helpful little tool
-specifically designed for creating file manifests.
+The [mast](http://github.com/rubyworks/mast) tool is helpful little
+utility specifically designed for creating file manifests.
 
 ```ruby
 state :need_manifest? do
