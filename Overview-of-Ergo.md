@@ -1,6 +1,6 @@
-## Overview
+# Overview of Ergo
 
-### Rule Script
+## Rule Script
 
 The Ergo *rules script* is looked up by the name `.ergo/rules.rb`.
 Where the file is found is taken to be the *root* directory.
@@ -19,7 +19,7 @@ language). They primarily contain a collection of `state` and `rule`
 definitions. States define conditions and rules define procedures to
 take based on those states.
 
-### States
+## States
 
 States are  conditions upon which rules depend to decide when a
 rules procedure should applied. General states are defined using the
@@ -50,7 +50,7 @@ against a specific string or a regular expression.
     env('PATH'=>/foo/)
 ```
 
-### Rules
+## Rules
 
 Rules take a state as an argument and attaches it to an action
 procedure. When fired, if the state condition evaluates as true,
@@ -88,7 +88,7 @@ interpreted to be a file state.
     end
 ```
 
-### Logic
+## Logic
 
 Rules sometimes require more nuanced conditions based on multiple states. 
 Ergo has a state logic system based on *set logic* that can be used
@@ -127,7 +127,7 @@ to it's book, put `private` before the `book` method.
 ```
 
 
-### Descriptions
+## Descriptions
 
 Rules can be given descriptions using the `desc` method. This simply allows
 a developer to get a list of the available rules by using the `-R/--rules`
@@ -175,7 +175,7 @@ will cause the digest to considered "null and void" causing all files to
 appear out-of-date, and thus causing all file rules to be triggered.
 
 
-### Continuous Integration
+## Continuous Integration
 
 Ergo can be run continuously by via the `-a/--autofire` option. To set the 
 interval provide then number of seconds to wait between firings.
@@ -189,7 +189,7 @@ seconds, or every 5 minutes. To stop autofiring us `kill` on the pid
 provided. (Note we will make an easier way to do this eventually.)
 
 
-### Building Useful Rules
+## Building Useful Rules
 
 Ergo doesn't dictate how rule procedures are coded. It's just Ruby. While it
 does provide easy access to FileUtils methods, beyond that the how of things
