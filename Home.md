@@ -6,3 +6,4 @@ Welcome to Ergo, the automated logical build tool.
 * [[Overview of Ergo]]
 * [[Common Recipes]]
 
+Ergo ....
