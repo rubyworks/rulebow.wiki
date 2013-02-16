@@ -1,1 +1,3 @@
-Welcome to the fire wiki!
+# Ergo
+
+[[Recipes]]
