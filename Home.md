@@ -1,10 +1,10 @@
-# Ergo
+# Rule Bow
 
-Welcome to Ergo, the automated logical build tool.
+Welcome to Rule Bow, the automated logical build tool.
 
 * [[Quick Start Guide]]
-* [[Overview of Ergo]]
-* [[Ergo Recipes]]
+* [[Overview]]
+* [[Recipes]]
 * [[FAQ]]
 
-Ergo ....
+Rule Bow ....
