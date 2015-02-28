@@ -1,4 +1,4 @@
-# Overview of Ergo
+# Overview of Rule Bow
 
 ## Rule Script
 
